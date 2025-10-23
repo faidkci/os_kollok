@@ -1,0 +1,7 @@
+/Users/admin/Desktop/qt projects/os_kollok/build/Qt_6_9_0_macos_dba3c3-Debug/CMakeFiles/os_kollok.dir
+/Users/admin/Desktop/qt projects/os_kollok/build/Qt_6_9_0_macos_dba3c3-Debug/CMakeFiles/edit_cache.dir
+/Users/admin/Desktop/qt projects/os_kollok/build/Qt_6_9_0_macos_dba3c3-Debug/CMakeFiles/rebuild_cache.dir
+/Users/admin/Desktop/qt projects/os_kollok/build/Qt_6_9_0_macos_dba3c3-Debug/CMakeFiles/list_install_components.dir
+/Users/admin/Desktop/qt projects/os_kollok/build/Qt_6_9_0_macos_dba3c3-Debug/CMakeFiles/install.dir
+/Users/admin/Desktop/qt projects/os_kollok/build/Qt_6_9_0_macos_dba3c3-Debug/CMakeFiles/install/local.dir
+/Users/admin/Desktop/qt projects/os_kollok/build/Qt_6_9_0_macos_dba3c3-Debug/CMakeFiles/install/strip.dir
